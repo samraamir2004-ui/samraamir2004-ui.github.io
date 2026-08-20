@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samra Amir — Poet & Writer</title>
+<meta name="description" content="The poetry portfolio of Samra Amir — poems about the heart, memory, longing, healing, and the quiet human experience.">
+<style>
+:root{
+  --ink:#292522; --muted:#746b65; --paper:#f8f4ee; --rose:#b88982;
+  --line:#ded4ca; --white:#fffdf9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,"Times New Roman",serif;line-height:1.7;
+}
+nav{
+  position:sticky;top:0;z-index:10;background:rgba(248,244,238,.94);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  padding:16px 7%;display:flex;justify-content:space-between;align-items:center;
+}
+.logo{font-size:20px;letter-spacing:.08em}
+nav a{color:var(--ink);text-decoration:none;margin-left:24px;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:80px 7%;
+background:radial-gradient(circle at 50% 35%,#fffdf9 0,#f8f4ee 52%,#eee6de 100%)}
+.hero-inner{max-width:850px}
+.kicker{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.25em;font-size:12px;color:var(--rose)}
+h1{font-size:clamp(58px,10vw,112px);font-weight:400;line-height:.95;margin:24px 0}
+.hero p{font-size:20px;color:var(--muted);max-width:650px;margin:0 auto 34px}
+.btn{
+ display:inline-block;padding:13px 25px;border:1px solid var(--ink);color:var(--ink);
+ text-decoration:none;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+ transition:.2s
+}
+.btn:hover{background:var(--ink);color:var(--white)}
+section{max-width:1100px;margin:auto;padding:100px 7%}
+.section-label{font-family:Arial,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--rose)}
+h2{font-size:45px;font-weight:400;margin:8px 0 30px}
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:70px;align-items:start}
+.about p{font-size:18px;color:#4e4844}
+.poems{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--white);border:1px solid var(--line);padding:34px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+.card h3{font-size:28px;font-weight:400;margin:0 0 8px}
+.card p{color:var(--muted);font-size:15px;margin:0}
+.status{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:var(--rose);margin-top:25px}
+.book{
+ background:#292522;color:#f8f4ee;padding:60px;border-radius:2px;
+ display:grid;grid-template-columns:1fr 1.5fr;gap:50px;align-items:center
+}
+.book .section-label{color:#cda8a1}
+.book h2{margin-top:5px}
+.book p{color:#d9d0c8;font-size:17px}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact p{max-width:600px;margin:0 auto 28px;color:var(--muted)}
+footer{padding:30px 7%;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:700px){
+ nav{padding:14px 5%} nav a{margin-left:10px;font-size:10px}
+ .about,.book{grid-template-columns:1fr;gap:25px}
+ .poems{grid-template-columns:1fr}
+ section{padding:70px 6%}
+ h2{font-size:38px}
+ .book{padding:35px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">SAMRA AMIR</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#poems">Poems</a>
+    <a href="#book">Book</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Poet · Writer · Observer of the Human Heart</div>
+    <h1>Words for<br>the quiet things.</h1>
+    <p>
+      Poetry about longing, memory, tenderness, heartbreak, healing,
+      and everything the heart struggles to say aloud.
+    </p>
+    <a class="btn" href="#poems">Enter the poems</a>
+  </div>
+</header>
+
+<section id="about">
+  <div>
+    <div class="section-label">01 — About</div>
+    <h2>A writer who listens closely.</h2>
+  </div>
+  <div class="about">
+    <div></div>
+    <div>
+      <p>
+        <strong>Samra Amir</strong> is a poet and writer drawn to the inner
+        landscapes of human experience. Her work explores emotion, attachment,
+        loss, identity, memory, and the fragile spaces between people.
+      </p>
+      <p>
+        With an interest in psychology, literature, and philosophy, she writes
+        with an eye for the meanings hidden beneath ordinary moments.
+        Her poetry is intimate, reflective, and rooted in the belief that
+        sometimes a few honest words can hold an entire life.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="poems">
+  <div class="section-label">02 — Selected Work</div>
+  <h2>Poems</h2>
+  <div class="poems">
+    <article class="card">
+      <div><h3>Selected Poem I</h3><p>Replace this card with one of your strongest published or portfolio poems.</p></div>
+      <div class="status">Poetry · Available to read</div>
+    </article>
+    <article class="card">
+      <div><h3>Selected Poem II</h3><p>A space for another poem exploring love, absence, memory, or the human heart.</p></div>
+      <div class="status">Poetry · Available to read</div>
+    </article>
+    <article class="card">
+      <div><h3>Selected Poem III</h3><p>Add a poem here that represents your distinctive voice as a writer.</p></div>
+      <div class="status">Poetry · Available to read</div>
+    </article>
+    <article class="card">
+      <div><h3>Selected Poem IV</h3><p>Use this space for a poem you would like editors, readers, or potential clients to discover.</p></div>
+      <div class="status">Poetry · Available to read</div>
+    </article>
+  </div>
+</section>
+
+<section id="book">
+  <div class="book">
+    <div>
+      <div class="section-label">03 — In progress</div>
+      <h2>To the One Who Has a Heart</h2>
+    </div>
+    <div>
+      <p>
+        A developing poetry collection exploring the places where poetry,
+        psychology, philosophy, love, and human vulnerability meet.
+      </p>
+      <p>
+        The collection is being shaped one poem at a time.
+        This space can later become the home for the book announcement,
+        excerpts, publication news, and purchase links.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-label">04 — Connect</div>
+  <h2>For readers & editors</h2>
+  <p>
+    Interested in reading my work, discussing a publication opportunity,
+    or commissioning a poem? Get in touch.
+  </p>
+  <!-- Replace the email below with your preferred public writing email. -->
+  <a class="btn" href="mailto:your.email@example.com">Email Samra</a>
+</section>
+
+<footer>
+  © 2026 Samra Amir · Poet & Writer
+</footer>
+
+</body>
+</html>
